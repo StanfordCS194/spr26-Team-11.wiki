@@ -4,7 +4,7 @@
 TBD
 
 ## Our Team
-| | | | | ![](images/tayo.JPG) |
+| | | | | ![](https://github.com/StanfordCS194/spr26-Team-11/tree/main/images/tayo.JPG) |
 | -------- | -------- | -------- | -------- | -------- |
 | Andrew | Ji Qi | Nick | Ose | Tayo |
 
