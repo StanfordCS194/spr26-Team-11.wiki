@@ -17,7 +17,7 @@ Theme music: _Who You Foolin_ by Gunna
 | Ji Qi | jiqini@stanford.edu | | | | |
 | Nick | | | | | |
 | Ose | | | | | |
-| Tayo | | | | | |
+| Tayo | olatayo@stanford.edu | Systems <br> C(++) |  | | |
 
 
 ## Team Communication
