@@ -14,7 +14,7 @@ Theme music: _Who You Foolin_ by Gunna
 | Member | Email | Skills | Personal Traits | Desired Growth | Weaknesses |
 | -------- | -------- | -------- | -------- | -------- | -------- |
 | Andrew | | | | | |
-| Ji Qi | | | | | |
+| Ji Qi | jiqini@stanford.edu | | | | |
 | Nick | | | | | |
 | Ose | | | | | |
 | Tayo | | | | | |
