@@ -4,7 +4,7 @@
 TBD
 
 ## Our Team
-![](<path to image>) | | | | |
+| | | | | ![](images/tayo.JPG) |
 | -------- | -------- | -------- | -------- | -------- |
 | Andrew | Ji Qi | Nick | Ose | Tayo |
 
