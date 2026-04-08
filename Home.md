@@ -17,7 +17,9 @@ Theme music: _Who You Foolin_ by Gunna
 | Ji Qi | jiqini@stanford.edu | | | | |
 | Nick | | | | | |
 | Ose | | | | | |
-| Tayo | olatayo@stanford.edu | Systems <br> C(++) |  | | |
+| Tayo | olatayo@stanford.edu | Systems <br> C(++) | Ready to explore new technical domains | | |
 
 
 ## Team Communication
+- Our team communicates over Slack using the team11-spring26 channel.
+- We have three weekly meetings on Sundays, Tuesdays, and Thursdays to sync on project progress and clarify goals for the week.
