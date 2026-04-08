@@ -4,7 +4,7 @@
 TBD
 
 ## Our Team
-| | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/jiqi.jpg" width="200" height="300"> | | | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/tayo.JPG" width="200" height="300"> |
+| | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/jiqi.jpg" width="200"> | | | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/tayo.JPG" width="200" > |
 | -------- | -------- | -------- | -------- | -------- |
 | Andrew | Ji Qi | Nick | Ose | Tayo |
 
@@ -14,7 +14,7 @@ Theme music: _Who You Foolin_ by Gunna
 | Member | Email | Skills | Personal Traits | Desired Growth | Weaknesses |
 | -------- | -------- | -------- | -------- | -------- | -------- |
 | Andrew | | | | | |
-| Ji Qi | jiqini@stanford.edu | | | | |
+| Ji Qi | jiqini@stanford.edu | UI/UX, User <br> Research, Figma, <br> React Native, <br> Product  | | | |
 | Nick | | | | | |
 | Ose | | | | | |
 | Tayo | olatayo@stanford.edu | Systems <br> C(++) | Ready to explore new technical domains | | |
