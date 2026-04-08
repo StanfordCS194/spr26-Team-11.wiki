@@ -4,7 +4,7 @@
 TBD
 
 ## Our Team
-| | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/jiqi.jpg" width="200"> | | | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/tayo.JPG" width="200"> |
+| | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/jiqi.jpg" width="180"> | | | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/tayo.JPG" width="200"> |
 | -------- | -------- | -------- | -------- | -------- |
 | Andrew | Ji Qi | Nick | Ose | Tayo |
 
