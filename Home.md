@@ -15,7 +15,7 @@ Theme music: _Who You Foolin_ by Gunna
 | -------- | -------- | -------- | -------- | -------- | -------- |
 | Andrew | | | | | |
 | Ji Qi | jiqini@stanford.edu | UI/UX, User <br> Research, Figma, <br> React Native, <br> Product  | | | |
-| Nick | | | | | |
+| Nick | nickdon3@stanford.edu| Embedded Systems <br> Arduino IDE <br> Python | Collaboration | UI/UX | Prioritizing |
 | Ose | | | | | |
 | Tayo | olatayo@stanford.edu | Systems <br> C(++) | Ready to explore new technical domains | | |
 
