@@ -14,7 +14,7 @@ Theme music: _Who You Foolin_ by Gunna
 | Member | Email | Skills | Personal Traits | Desired Growth | Weaknesses |
 | -------- | -------- | -------- | -------- | -------- | -------- |
 | Andrew | agrant27@stanford.edu| Backend <br> Systems <br> C/C++| Team Player | Backend Development | Procrastination|
-| Ji Qi | jiqini@stanford.edu | UI/UX, User <br> Research, Figma, <br> React Native, <br> Product  | Problem solver| Frontend | Overthinker |
+| Ji Qi | jiqini@stanford.edu | UI/UX, User <br> Research, Figma, <br> React Native, <br> Product  | Problem solver| System Design | Over thinker |
 | Nick | nickdon3@stanford.edu| Embedded Systems <br> Arduino IDE <br> Python | Collaboration | UI/UX | Prioritizing |
 | Ose | okhihan@stanford.edu | Backend <br> Java| Hard worker| Large development experience | Procrastination |
 | Tayo | olatayo@stanford.edu | Systems <br> C(++) | Ready to explore new technical domains | AI/Backend Development | Procrastination|
