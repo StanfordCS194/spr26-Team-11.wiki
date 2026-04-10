@@ -13,7 +13,7 @@ Theme music: _Who You Foolin_ by Gunna
 ## Team Member Matrix
 | Member | Email | Skills | Personal Traits | Desired Growth | Weaknesses |
 | -------- | -------- | -------- | -------- | -------- | -------- |
-| Andrew | agrant27@stanford.edu| Backend, Systems| | | |
+| Andrew | agrant27@stanford.edu| Backend <br> Systems <br> C/C++| | | |
 | Ji Qi | jiqini@stanford.edu | UI/UX, User <br> Research, Figma, <br> React Native, <br> Product  | | | |
 | Nick | nickdon3@stanford.edu| Embedded Systems <br> Arduino IDE <br> Python | Collaboration | UI/UX | Prioritizing |
 | Ose | | | | | |
