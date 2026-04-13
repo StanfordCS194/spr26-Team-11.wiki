@@ -17,7 +17,7 @@ Theme music: _Who You Foolin_ by Gunna
 | Ji Qi | jiqini@stanford.edu | UI/UX, User <br> Research, Figma, <br> React Native, <br> Product  | User Oriented | System Design | Procrastination |
 | Nick | nickdon3@stanford.edu| Embedded Systems <br> Arduino IDE <br> Python | Collaboration | UI/UX | Prioritizing |
 | Ose | okhihan@stanford.edu | Backend <br> Java| Hard worker| Large development experience | Procrastination |
-| Tayo | olatayo@stanford.edu | Systems <br> C(++) | Ready to explore new technical domains | AI/Backend Development | Procrastination|
+| Tayo | olatayo@stanford.edu | Systems <br> C(++) | Ready to explore new technical domains | AI/Backend Development | Time blocking |
 
 
 ## Team Communication
