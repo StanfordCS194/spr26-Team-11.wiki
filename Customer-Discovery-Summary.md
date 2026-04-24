@@ -13,4 +13,17 @@ So far, our product has been split into two parts: the development of the UI, wh
 ## Our findings
 | Target Audience Member (TAM) | Insights |
 | -------- | -------- |
-| TAM 1 | - test |
+| TAM 1: Henock Tilahun | ## Hopes
+
+- Wants confidence that they can use AI **without needing manager approval or risking consequences**
+- Wants to safely use AI on company documents (e.g., PDFs, internal reports) without violating company policy
+- Values the ability to summarize text messages or Slack conversations to stay organized
+- Interested in using AI casually as well (e.g., quick facts, personal questions) without switching tools
+
+## Fears
+
+- Still worried that sensitive company data could be leaked, even unintentionally
+- Concerned about unclear data policies — not knowing where their inputs are stored or used
+- Not very knowledgeable about software systems (more mechanically focused), which increases uncertainty around trust
+- Skeptical about whether a “local AI” is truly secure or just marketed that way
+- Concerned that the AI might misinterpret context in emails or documents |
