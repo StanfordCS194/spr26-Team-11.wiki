@@ -13,4 +13,4 @@ So far, our product has been split into two parts: the development of the UI, wh
 ## Our findings
 | Target Audience Member (TAM) | Insights |
 | -------- | -------- |
-| TAM 1 | -  |
+| TAM 1 | - test |
