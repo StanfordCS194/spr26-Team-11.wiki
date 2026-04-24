@@ -11,17 +11,7 @@ We are striving to become experts on this audience by collecting primary source 
 So far, our product has been split into two parts: the development of the UI, which we envision being very similar to macOS's Spotlight interface, and the construction of the backend indexing and search functionality, which we are simultaneously building through a command-line interface. Our data collection consisted of observing target audience members' current Spotlight use patterns (to extract meaningful data from their computers) and allowing them to use the command line interface to observe how the content of their requests differed from what they might use Spotlight for.
 
 ## Our findings
-| Target Audience Member (TAM) | Insights |
-| -------- | -------- |
-| TAM 1: Henock Tilahun | **Hopes**
-- Use AI without needing manager approval or risking consequences  
-- Safely analyze company documents (PDFs, internal reports) within policy  
-- Summarize emails, texts, and Slack conversations for organization  
-- Use AI for both work + casual tasks without switching tools  
 
-**Fears**
-- Sensitive company data could be leaked (even unintentionally)  
-- Unclear data policies (where inputs are stored/used)  
-- Limited software knowledge increases uncertainty and lack of trust  
-- “Local AI” may not actually be secure (skepticism of claims)  
-- AI may misinterpret context in emails or documents  
+| Target Audience Member (TAM) | Insights |
+|-----------------------------|----------|
+| TAM 1: Henock Tilahun | **Hopes**<br>Use AI without needing manager approval or risking consequences<br>Safely analyze company documents (PDFs, internal reports) within policy<br>Summarize emails, texts, and Slack conversations for organization<br>Use AI for both work + casual tasks without switching tools<br><br>**Fears**<br>Sensitive company data could be leaked (even unintentionally)<br>Unclear data policies (where inputs are stored/used)<br>Limited software knowledge increases uncertainty and lack of trust<br>“Local AI” may not actually be secure (skepticism of claims)<br>AI may misinterpret context in emails or documents |
