@@ -24,4 +24,4 @@ So far, our product has been split into two parts: the development of the UI, wh
 - Unclear data policies (where inputs are stored/used)  
 - Limited software knowledge increases uncertainty and lack of trust  
 - “Local AI” may not actually be secure (skepticism of claims)  
-- AI may misinterpret context in emails or documents  |
+- AI may misinterpret context in emails or documents  
