@@ -1,7 +1,7 @@
-# Team Hearth
+# Team Atlas
 
 ## Project Synopsis
-Hearth is a locally-run AI executive assistant that indexes data across your machine (local files, emails, messages, calendar events, and integrated external devices) to deliver three core capabilities: intelligent cross-domain search, automated calendar time-block allocation, and integration with wearable technologies. Because all processing happens on-device, users retain complete ownership of their data.
+Atlas is a locally run AI executive assistant that indexes data across your machine (local files, emails, messages, and calendar events) to deliver intelligent cross-domain search. Because all processing happens on-device, users retain complete ownership of their data.
 
 ## Our Team
 |<img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/AndrewBamboo.jpg" height="150"> | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/jiqi.jpg" height="150"> | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/Nick_Zoomed_In.jpg" height="150"> | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/OsePic.jpg" height="150" > | <img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-11/main/images/tayo.JPG" height="150" > |
