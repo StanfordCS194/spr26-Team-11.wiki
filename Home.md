@@ -25,3 +25,5 @@ Theme music: _Who You Foolin_ by Gunna
 - We have three weekly meetings on Sundays, Tuesdays, and Thursdays to sync on project progress and clarify goals for the week.
 
 Product Requirements Document: https://docs.google.com/document/d/1XNMLu2dVLrun_9zOZJj0dowgdCrn7m05Ub3sy9HSQmc/edit?usp=sharing
+
+Measure for success: https://docs.google.com/document/d/1g62IKt6nvCIdBjYzg9ZTRFbrGFCK32Jq7d6Mz8Tdcqw/edit?usp=sharing
